@@ -1,1 +1,1 @@
-OmniX Update v1.3.6 Released!
+OmniX Update v1.3.7 Released!
